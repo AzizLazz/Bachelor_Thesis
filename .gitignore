@@ -1,0 +1,37 @@
+# Exclude large folders
+datasets/
+TURL/
+
+# Exclude large TURL2 folders
+TURL2/output/
+TURL2/data/
+TURL2/cache/
+TURL2/bert-base-uncased-pretrain/
+TURL2/bert-base-uncased-local/
+TURL2/core
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+venv/
+*.pkl
+
+# Large model files
+*.bin
+*.pt
+*.pth
+*.h5
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
